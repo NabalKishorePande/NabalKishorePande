@@ -1,10 +1,24 @@
 # Nabal Kishore Pande
 
-**Independent Researcher & Author | Decision Systems | Research Frameworks | Execution Intelligence | Scholarship Preparation Intelligence**
+**Independent Researcher & Author**  
+Decision Systems | Strategic Thinking | Problem Diagnosis | Research Frameworks | Execution Intelligence
 
-I am an independent researcher and author based in Pithoragarh, Uttarakhand, India. My work focuses on building evidence-based resources, practical research frameworks, and reusable systems that help people make better decisions and carry out complex work with clarity.
+Based in Pithoragarh, Uttarakhand, India.
 
-I work across research, publishing, scholarship preparation, and fiction. I keep these areas distinct so readers can find the work most relevant to them.
+I develop research-based frameworks, structured methods and practical resources for better decision-making and execution.
+
+My work focuses on identifying problems, examining evidence, structuring complex information and converting research into usable systems.
+
+My current areas of work include:
+
+- **Decision Systems:** Methods for improving decision quality and evaluating alternatives.
+- **Strategic Thinking:** Frameworks for analysing situations, constraints and possible courses of action.
+- **Problem Diagnosis:** Structured approaches to identifying root causes and examining assumptions.
+- **Research Frameworks:** Reusable methods for organising, evaluating and presenting evidence.
+- **Execution Intelligence:** Systems that connect planning, decisions and practical implementation.
+- **Scholarship Preparation Intelligence:** Evidence-based resources for students pursuing fully funded international education.
+
+I use GitHub to organise research projects, publish structured resources, document frameworks and make selected work accessible for further use.
 
 ## Areas of Work
 
