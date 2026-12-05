@@ -61,7 +61,7 @@ My work includes:
 
 For research collaboration and professional enquiries:
 
-**Email:** ernaval67@gmail.com
+**Email:** ernawal67@gmail.com
 
 ---
 
